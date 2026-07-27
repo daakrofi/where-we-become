@@ -1,0 +1,8 @@
+# Publish only the generated reader and its minimal repository metadata.
+*
+!.gitignore
+!README.md
+!docs/
+!docs/**
+!.github/
+!.github/**
